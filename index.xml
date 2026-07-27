@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Home on Abhirup Ghosh</title>
+    <link>https://abhirup-ghosh.github.io/</link>
+    <description>Recent content in Home on Abhirup Ghosh</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://abhirup-ghosh.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Academia</title>
+      <link>https://abhirup-ghosh.github.io/academia/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/academia/</guid>
+      <description>Gravitational-wave physics, tests of general relativity, and academic CV &amp;amp; publications.</description>
+    </item>
+    <item>
+      <title>CV &amp; Certificates</title>
+      <link>https://abhirup-ghosh.github.io/cv/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/cv/</guid>
+      <description>Résumé, professional roles and data-science certifications.</description>
+    </item>
+    <item>
+      <title>In the News</title>
+      <link>https://abhirup-ghosh.github.io/news/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/news/</guid>
+      <description>Media coverage and press mentions of my gravitational-wave research.</description>
+    </item>
+    <item>
+      <title>Photobook</title>
+      <link>https://abhirup-ghosh.github.io/scrapbook/photobook/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/scrapbook/photobook/</guid>
+      <description>Selected photography from travels and everyday life.</description>
+    </item>
+    <item>
+      <title>Portfolio</title>
+      <link>https://abhirup-ghosh.github.io/portfolio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/portfolio/</guid>
+      <description>Selected data-science and machine-learning projects — case studies, ML projects, data visualization and a few things built for fun.</description>
+    </item>
+    <item>
+      <title>Sketchbook</title>
+      <link>https://abhirup-ghosh.github.io/scrapbook/sketchbook/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/scrapbook/sketchbook/</guid>
+      <description>Doodles and digital art.</description>
+    </item>
+    <item>
+      <title>Useful Resources</title>
+      <link>https://abhirup-ghosh.github.io/resources/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://abhirup-ghosh.github.io/resources/</guid>
+      <description>A curated, work-in-progress collection of resources I compiled while moving into data science.</description>
+    </item>
+  </channel>
+</rss>
